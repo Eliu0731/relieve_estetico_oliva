@@ -1,0 +1,7 @@
+__pycache__/
+trabajo*/
+trab_*/
+*.npy
+*.tif
+*.jpg
+*.zip

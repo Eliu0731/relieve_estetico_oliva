@@ -1,0 +1,11 @@
+numpy
+scipy
+pillow
+shapely>=2
+pyproj
+rasterio
+pyogrio
+httpx
+geopandas
+pyflwdir
+matplotlib
